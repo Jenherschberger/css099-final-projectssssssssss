@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<title>Lynn Painter's books</title>
+<body>
+    <header>
+        <h1>All of Lynn Painter's books!</h1>
+        <nav>
+            <a href="index.html">Home page</a>
+            <a href="about.html">About page</a>
+            <a href="characters.html">Characters</a>
+        </nav>
+        <img src="images/books.jpg" alt="Aesthetic Books" id="stack">
+        <br>
+        <a href="https://www.barnesandnoble.com/search?q=Lynn%20Painter" target="_blank" id="link">Buy Lynn Painter's books.</a>
+    </header>
+
+    <main>
+        <h2>Better Than the Movies series</h2>
+        <ol>
+            <li>Better Than the Movies</li>
+            <li>Nothing Like the Movies</li>
+        </ol>
+
+        <h2>Mr. Wrong Number series</h2>
+        <ol>
+            <li>Mr. Wrong Number</li>
+            <li>The Love Wager</li>
+        </ol>
+
+        <h2>Standalones</h2>
+        <ol>
+            <li>Betting on You</li>
+            <li>The Do-Over</li>
+            <li>Happily Never After</li>
+            <li>Accidentally Amy</li>
+            <li>Maid for Each Other</li>
+            <li>Fake Skating</li>
+            <li>First and Forever</li>
+            <li>Trust Fall</li>
+        </ol>
+    </main>
+
+    <section>
+        <h2>Add the books you want to read to the list!</h2>
+        <input type="text" id="books" placeholder="Enter a book..." maxlength="50">
+        <br>
+        <button id="button" type="button">Submit</button>
+        <p id="message"></p>
+    </section>
+
+    <section>
+        <h2>Books you added to your list!</h2>
+        <ul id="bookList"></ul>
+    </section>
+
+    <section id="quiz">
+    <h2>How well do you know Lynn Painter's books?</h2>
+
+    <p id="question">Question will appear here!</p>
+
+    <div id="answers"></div>
+
+    <p id="quizMessage"></p>
+
+    <button id="nextButton" type="button">Next Question</button>
+
+    <p id="score"></p>
+</section>
+
+    <footer>
+        <p>Created by Jenna Herschberger.</p>
+    </footer>
+</body>
+</html>
